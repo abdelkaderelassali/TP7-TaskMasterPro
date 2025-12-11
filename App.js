@@ -36,7 +36,11 @@ function LoginScreen({ navigation }) {
     <View style={styles.center}>
       <Text style={styles.header}>TaskMaster Pro</Text>
       <TextInput placeholder="Email" style={styles.input} value={email} onChangeText={setEmail} />
-      <TextInput placeholder="Mot de passe" secureTextEntry style={styles.input} />
+      <TextInput 
+  placeholder="Mot de passe" 
+  secureTextEntry={true} 
+  style={styles.input} 
+/>
       <Button title="Connexion" onPress={handleLogin} />
     </View>
   );
